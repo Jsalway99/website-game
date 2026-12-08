@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Schools Out Trailer</title>
+    <meta charset="UTF-8">
+    <style>
+        body{
+            background:#111;
+            color:white;
+            text-align:center;
+            font-family:Arial, sans-serif;
+            padding:20px;
+        }
+
+        iframe{
+            width:800px;
+            max-width:100%;
+            height:450px;
+            border:none;
+        }
+
+        a{
+            color:lightblue;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Schools Out Trailer</h1>
+
+<iframe
+    src="https://www.youtube.com/watch?v=Y9VHHbzpUeM"
+    allowfullscreen>
+</iframe>
+
+<p>
+    <a href="index.html">Back to Home</a>
+</p>
+
+</body>
+</html>
